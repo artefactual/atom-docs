@@ -12,7 +12,7 @@ multilingual, :term:`multi-repository <multi-repository system>` environment.
 Technical overview
 ==================
 
-.. image:: images/what-is-atom.*
+.. image:: images/what-is-atom.svg
    :align: right
    :width: 50%
    :alt: A diagram of AtoM's technical architecture
