@@ -97,9 +97,9 @@ the latest LTS version of node, v22 or above is required for AtoM 2.9+.
 
 The tarball is missing three required files for this:
 
-* :version-ref:`package.json<https://github.com/artefactual/atom/blob/stable/{version}.x/package.json>`
-* :version-ref:`package-lock.json<https://github.com/artefactual/atom/blob/stable/{version}.x/package-lock.json>`
-* :version-ref:`webpack.config.js <https://github.com/artefactual/atom/blob/stable/{version}.x/webpack.config.js>`
+* :at-code:`package.json`
+* :at-code:`package-lock.json`
+* :at-code:`webpack.config.js`
 
 Copy the above files from the *correct stable branch*
 (stable/|version|.x for AtoM |version|) of our `AtoM repo <https://github.com/artefactual/atom/>`_.
