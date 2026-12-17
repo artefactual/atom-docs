@@ -37,9 +37,12 @@ available fields listed below.
    :alt: An image of the Visible elements menu in AtoM
 
 Each visible elements area includes a list of :term:`fields <field>` with
-check boxes next to them. When an element's checkbox is |check| **checked**,
-that element will be VISIBLE to public users. When it is |uncheck| **unchecked**,
-it will NOT be visible to public users (e.g. those not logged in).
+check boxes next to them. The `area headings` check boxes will make the header
+visible or not visible to public users, it will NOT hide the elements under the
+header. To hide elements, use the check boxes under `elements`. When checkbox is
+|check| **checked**, that header/element will be VISIBLE to public users. When
+it is |uncheck| **unchecked**, it will NOT be visible to public users (e.g. those
+not logged in).
 
 .. IMPORTANT::
 
@@ -76,9 +79,9 @@ Hide or show the login button
 An :term:`administrator` can hide the login button for public users. The
 default setting allows the login button to be visible to all users. To change
 this so that the login button is hidden to public users, an
-:term:`administrator` can click the Global section of Visible Elements and 
-uncheck the login button. Click "Save", and exit Visible Elements. The login 
-button will still be visible for authenticated (i.e. logged in) users, but 
+:term:`administrator` can click the Global section of Visible Elements and
+uncheck the login button. Click "Save", and exit Visible Elements. The login
+button will still be visible for authenticated (i.e. logged in) users, but
 hidden for unauthenticated users.
 
 .. image:: images/visible-elements-global.*
@@ -96,8 +99,8 @@ the site URL.
 
 .. SEEALSO::
 
-   A system administrator can also fully disable the ability to log into AtoM, 
-   if you are using a version of AtoM as a read-only access site. See: 
+   A system administrator can also fully disable the ability to log into AtoM,
+   if you are using a version of AtoM as a read-only access site. See:
 
    * :ref:`read-only-mode`
 
@@ -138,6 +141,11 @@ To hide an :term:`area header` from public view, simply uncheck the checkbox
 next to the header name. Remember to click "Save" in the :term:`button block`
 at the bottom of the page when you are finished.
 
+.. IMPORTANT::
+   Hiding an :term:`area header` only hides the header for the information area
+   and does NOT hide the fields within the information area. To hide the fields
+   within the information area, see: :ref:`visible-elements-fields`
+
 For illustration, below is an example description, displayed using the
 :ref:`ISAD template <isad-template>`, with all
 :term:`area headers <area header>` visible (i.e. all check boxes |check|
@@ -163,21 +171,24 @@ hidden (i.e. all check boxes |uncheck| unchecked):
 Hide or show metadata fields
 ============================
 
-Within the :ref:`ISAD <isad-template>`, :ref:`RAD <rad-template>`, and 
-:ref:`DACS <dacs-template>` templates for 
-:term:`archival descriptions <archival description>`, specific
-:term:`fields <field>` can also be hidden from public users if desired.
+In all archival description templates, specific fields can be hidden from public
+users. The :ref:`ISAD <isad-template>`, :ref:`RAD <rad-template>`, and
+:ref:`DACS <dacs-template>` templates each have their own sections for hiding
+fields. :ref:`DC <dc-template>` and :ref:`MODS <mods-template>` inherit their
+visible fields from :ref:`ISAD <isad-template>`.
 
 The names of each field available in the ISAD, RAD, and DACS elements areas are
 taken directly from field names in AtoM's data entry templates - which are
-themselves drawn directly from the related content standards. For specific
-information on each field, see: :ref:`data-entry`.
+themselves drawn directly from the related content standards. :ref:`DC <dc-template>`
+and :ref:`MODS <mods-template>` inherit their visible fields from
+:ref:`ISAD <isad-template>`. For specific information on each field, see:
+:ref:`data-entry`.
 
 An authenticated (logged-in) :term:`administrator` can |check| check the
 checkboxes to reveal the :term:`field`, while an |uncheck| unchecked box hides
 the field. To review which fields can be hidden from the public, select the
-ISAD template, the RAD template, and/or the DACS template as applicable. Whether 
-you choose to hide or show elements from the ISAD, RAD, and/or DACS area 
+ISAD template, the RAD template, and/or the DACS template as applicable. Whether
+you choose to hide or show elements from the ISAD, RAD, and/or DACS area
 depends on which :ref:`default template <default-templates>` you are using.
 
 .. image:: images/visible-elements-isad.*

@@ -1437,8 +1437,9 @@ Glossary
     :term:`fields <field>` in the database from the public (i.e.,
     unauthorized users, or users who are not logged in). To review which
     fields can be hidden from view, select ISAD template, RAD template,
-    Digital object metadata area, and/or Physical Storage. The
-    :term:`administrator` can click on the checkboxes to reveal the field,
-    while an unchecked box hides the field. See :ref:`Visible elements
-    <visible-elements>`.
+    Digital object metadata area, and/or Physical Storage.
+    :ref:`DC <dc-template>` and :ref:`MODS <mods-template>` inherit their
+    visible fields from :ref:`ISAD <isad-template>`.The :term:`administrator`
+    can click on the checkboxes to reveal the field, while an unchecked box
+    hides the field. See :ref:`Visible elements <visible-elements>`.
 
